@@ -14,8 +14,8 @@ For policy changes, first generate the approved public HTML export using
 `npm run build:legal-site` in the app checkout. From this repository run
 
 ```sh
-node build.cjs --from ../app/output/legal-content
-node build.cjs --check --from ../app/output/legal-content
+node build.cjs --from ../app/output/chitro-legal-site
+node build.cjs --check --from ../app/output/chitro-legal-site
 ```
 
 Adjust the relative path to the export folder. The builder reads only the four
